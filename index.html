@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo"><img class="invert" src="logo.svg" alt="logo"></div>
+        <div class="search">
+            <div class="home">
+                <i class="fa-solid fa-house"></i>
+            </div>
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Play Songs?" class="search-input">
+                <div class="browse">
+                    <img class="invert" src="browse.svg" alt="browse">
+                </div>
+            </div>
+        </div>
+        <div class="account">
+            Sign Up
+            <button id="login">
+                Log in
+            </button>
+        </div>
+    </div>
+    <div class="container flex">
+        <div class="left">
+
+            <div class="library text-color rounded m-1 p-1 flex align-center" style="flex-wrap: wrap">
+                <img class="invert" src="library.svg" alt="library">
+                Your Library
+                <div class="playing">
+                    <div class="artist">
+                       
+                    </div>
+                    <div class="songList">
+                        <ul>
+    
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="footer">
+                <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                <div><a href="https://www.spotify.com/jp/privacy/"><span>Safety&Privacy Center</span></a></div>
+                <div><a href="https://www.spotify.com/jp/privacy-policy/"><span>Privacy Policy</span></a></div>
+                <div><a href="https://www.spotify.com/jp/cookies-policy/"><span>Cookies</span></a></div>
+                <div><a href="https://www.spotify.com/jp/privacy=policy/#s3"><span>About Us</span></a></div>
+                <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="choose">
+                <a href="http://127.0.0.1:5500/artist.html" style="text-decoration: none;">
+                    <h2 class="category">
+                        Popular Artists
+                    </h2>
+                </a>
+                <div class="popular">
+                    <div class="Artists Pritam" role="button">
+                        <img src="https://i.scdn.co/image/ab67616100005174cb6926f44f620555ba444fca" alt="">
+
+                        <p class="p1 prt">
+                            Pritam
+                        </p>
+                        <p class="p2">
+                            Artist
+                        </p>
+                    </div>
+                    <div class="Artists S-J">
+                        <img src="https://i.scdn.co/image/ab67616100005174bd6fbc7d0973cc33940781ad" alt="">
+                        <p class="p1 sj">
+                            Sachin-Jigar
+                        </p>
+                        <p class="p2">
+                            Artist
+                        </p>
+                    </div>
+                    <div class="Artists Rahman">
+                        <img src="https://i.scdn.co/image/ab67616100005174b19af0ea736c6228d6eb539c" alt="">
+                        <p class="p1 arr">
+                            A. R Rahman
+                        </p>
+                        <p class="p2">
+                            Artist
+                        </p>
+                    </div>
+                    <div class="Artists Arijit">
+                        <img src="https://i.scdn.co/image/ab676161000051745ba2d75eb08a2d672f9b69b7" alt="">
+                        <p class="p1 as">
+                            Arijit Singh
+                        </p>
+                        <p class="p2">
+                            Artist
+                        </p>
+                    </div>
+                    <div class="Artists Aslam">
+                        <img src="https://i.scdn.co/image/ab67616100005174c40600e02356cc86f0debe84" alt="">
+                        <p class="p1 aa">
+                            Atif Aslam
+                        </p>
+                        <p class="p2">
+                            Artist
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="choose">
+                <h2 class="category">
+                    Popular Albums
+                </h2>
+                <div class="popAlb">
+                    <div class="Artists a" role="button">
+                        <img src="https://i.scdn.co/image/ab67616d00001e0209c9bf421422262c368009d6" alt="">
+                        <p class="p1">
+                            Patandar
+                        </p>
+                        <p class="p2">
+                            Arjan Dhillon
+                        </p>
+                    </div>
+                    <div class="Artists">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02aad3f4b601ae8763b3fc4e88" alt="">
+                        <p class="p1">
+                            GLORY
+                        </p>
+                        <p class="p2">
+                            Yo Yo Honey Singh
+                        </p>
+                    </div>
+                    <div class="Artists">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02e62ca3548e739bd85eebbbc9" alt="">
+                        <p class="p1">
+                            G.O.A.T
+                        </p>
+                        <p class="p2">
+                            Diljit Dosanjh
+                        </p>
+                    </div>
+                    <div class="Artists">
+                        <img src="https://i.scdn.co/image/ab67616d00001e0252fe6875028c892308ffc2f7" alt="">
+                        <p class="p1">
+                            Jab We Met
+                        </p>
+                        <p class="p2">
+                            Various Artists
+                        </p>
+                    </div>
+                    <div class="Artists">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02707ea5b8023ac77d31756ed4" alt="">
+                        <p class="p1">
+                            Yeh Jawani Hai Deewani
+                        </p>
+                        <p class="p2">
+                            Pritam
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="controls">
+        <div class="name">
+        </div>
+        <div class="change">
+            <button class="back next-back">
+                <i class="fa-solid fa-backward-step"></i>
+            </button>
+            <button class="pause">
+                <i class="fa-solid fa-play"></i>
+            </button>
+            <button class="next next-back">
+                <i class="fa-solid fa-forward-step"></i>
+            </button>
+        </div>
+        <div class="volume"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
